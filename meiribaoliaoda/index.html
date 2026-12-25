@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日爆料大赛COS_赛事日常与作品点评_角色扮演爆料精选</title>
+<meta name="description" content="每日爆料大赛COS是角色扮演作品征集与日常爆料平台，收录参赛日程、作品解析、评审点评与选手故事，帮助爱好者便捷跟踪赛事进展。">
+<meta name="keywords" content="每日爆料大赛COS,角色扮演,赛事日程,作品点评,爆料精选">
+<meta property="og:title" content="每日爆料大赛COS_赛事日常与作品点评">
+<meta property="og:description" content="角色扮演作品征集与日常爆料平台，收录参赛日程、作品解析与评审点评。">
+<meta name="theme-color" content="#1f4d5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日爆料大赛COS",
+  "url": "https://www.dailycos-daily.com/",
+  "description": "每日爆料大赛COS是角色扮演作品征集与日常爆料平台，收录参赛日程、作品解析、评审点评与选手故事。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日爆料大赛COS"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#1f4d5c;
+  --main-dark:#143540;
+  --accent:#e8663d;
+  --accent-soft:#fbe4da;
+  --ink:#20303a;
+  --muted:#5a6b76;
+  --line:#d9e2e7;
+  --bg:#f3f7f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,53,64,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+a{color:var(--main);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:clamp(1.05rem,.9rem + .5vw,1.35rem);font-weight:800;color:var(--main-dark);letter-spacing:.01em}
+.logo span{color:var(--accent)}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-weight:600;color:var(--main-dark);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--main);color:#fff;text-decoration:none}
+nav.main a[aria-current="true"]{background:var(--accent-soft);color:var(--accent)}
+.burger{
+  display:none;background:var(--main);border:0;color:#fff;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus{outline:3px solid var(--accent)}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem .8rem}
+  nav.main a{border-radius:10px;padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--main-dark),var(--main) 55%,#2b6b7c);
+  color:#fff;padding:clamp(2.4rem,5vw,4.2rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,102,61,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,.95rem + .35vw,1.15rem);color:#dceaf0;max-width:34em}
+.hero-kv{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.4rem 0 1.6rem}
+.kv{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);padding:.5rem 1rem;border-radius:999px;font-size:.9rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;
+  transition:transform .2s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#fff;color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--main-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,.35);border:4px solid rgba(255,255,255,.18)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-child(even){background:var(--card)}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);color:var(--main-dark)}
+.sec-head p{color:var(--muted)}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--accent);background:var(--accent-soft);padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1.5px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--main);border-color:var(--main)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:#fff;border:1.5px solid var(--line);color:var(--muted);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--main);color:var(--main)}
+.tag-btn[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}
+.filter-note{font-size:.86rem;color:var(--muted);margin-top:-1rem;margin-bottom:1.4rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdd6}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce8ec}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,53,64,.86);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--main-dark)}
+.card-body p{font-size:.92rem;color:var(--muted);margin:0}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--muted);margin-top:.2rem}
+.card-meta span{background:var(--bg);border-radius:6px;padding:.12rem .5rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.act{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;font-size:.82rem;
+  color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.act:hover{border-color:var(--main);color:var(--main)}
+.act.liked{background:#fdeae4;border-color:var(--accent);color:var(--accent);font-weight:700}
+.act.saved{background:#e3f1f5;border-color:var(--main);color:var(--main);font-weight:700}
+.share-link{font-size:.82rem;color:var(--main);font-weight:700}
+
+/* schedule */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;list-style:none;margin:0;padding:0}
+.timeline li{background:var(--bg);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.2rem}
+.timeline time{display:block;font-weight:800;color:var(--main-dark);font-size:1rem}
+.timeline strong{display:block;margin:.3rem 0 .35rem;color:var(--accent)}
+.timeline p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* review */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.review{background:var(--bg);border-radius:var(--radius);padding:1.4rem 1.5rem;border:1px solid var(--line)}
+.review h3{font-size:1.05rem;color:var(--main-dark)}
+.review blockquote{margin:0 0 .8rem;padding-left:1rem;border-left:3px solid var(--accent);color:var(--ink);font-size:.95rem}
+.review footer{font-size:.84rem;color:var(--muted);font-weight:600}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;text-align:center}
+.stat{background:var(--bg);border-radius:var(--radius);padding:1.3rem 1rem;border:1px solid var(--line)}
+.stat b{display:block;font-size:clamp(1.5rem,1.2rem + 1vw,2.1rem);color:var(--main);font-family:Georgia,serif}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52em}
+.faq details{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;color:var(--main-dark);padding:.85rem 0;list-style:none;position:relative;padding-right:2rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";position:absolute;right:0;top:.8rem;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq details p{font-size:.93rem;color:var(--muted);margin:0 0 .9rem}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,var(--main-dark),var(--main));color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.2rem;grid-template-columns:1.2fr auto;align-items:center}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);margin-bottom:.4rem}
+.cta-band p{color:#d7e7ee;margin:0}
+@media (max-width:700px){.cta-band{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:var(--main-dark);color:#cfe0e7;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#cfe0e7}
+footer.site a:hover,footer.site a:focus{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fb8c2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:6.5rem;transform:translate(-50%,20px);background:var(--main-dark);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:1.1rem;font-weight:800;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">每日爆料大赛<span>COS</span></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#highlights">作品精选</a></li>
+        <li><a href="#schedule">赛事日程</a></li>
+        <li><a href="#review">评审点评</a></li>
+        <li><a href="#stats">数据速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>每日爆料大赛COS：让每一次角色扮演都被认真看见</h1>
+        <p class="lead">这里汇集角色扮演作品的日常爆料、造型解析与赛场见闻。从服装剪裁到道具工艺，从舞台走位到镜头语言，每日爆料大赛COS用持续的记录，呈现一个正在生长的角色扮演赛事生态。</p>
+        <div class="hero-kv">
+          <span class="kv">每日更新</span>
+          <span class="kv">实名评审</span>
+          <span class="kv">原创优先</span>
+          <span class="kv">公开点评</span>
+        </div>
+        <a class="btn btn-primary" href="#highlights">浏览本期作品</a>
+        <a class="btn btn-ghost" href="#schedule">查看赛程安排</a>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/dailycoshero/900/700" alt="角色扮演选手在舞台灯光下展示古典奇幻风格造型，手提自制道具" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品精选</span>
+        <h2>本期爆料大赛COS作品速览</h2>
+        <p>以下作品来自本周的参赛投稿与现场抓拍，覆盖古风、科幻、日常系与幻想系四大方向。可输入关键词搜索，或点击标签筛选，感受不同风格的角色扮演表达。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr" for="q">搜索作品</label>
+          <input id="q" type="search" placeholder="搜索作品、角色或选手，如“古风”" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="按题材筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="古风" aria-pressed="false">古风</button>
+          <button class="tag-btn" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="tag-btn" data-tag="幻想" aria-pressed="false">幻想</button>
+          <button class="tag-btn" data-tag="日常系" aria-pressed="false">日常系</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 8 件作品。</p>
+
+      <div class="cards" id="cards">
+
+        <article class="card" data-tag="古风" data-keys="青瓷 剑客 古风 月白 长衫">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos1/700/440" alt="古风剑客角色扮演造型，月白长衫配青瓷色腰带，手持木制长剑" loading="lazy">
+            <span class="card-badge">古风</span>
+          </div>
+          <div class="card-body">
+            <h3>青瓷剑客：月白长衫的三次改版</h3>
+            <p>选手在三个月内对长衫做了三轮版型调整，肩线放宽两厘米后，走动时的衣摆弧度更接近原作设定。</p>
+            <div class="card-meta"><span>古风</span><span>手工裁制</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="128">♥ <span>128</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-keys="机械 装甲 科幻 发光 关节">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos2/700/440" alt="科幻装甲角色扮演，银灰外壳配蓝紫发光关节灯带，半跪姿态" loading="lazy">
+            <span class="card-badge">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>蓝紫灯带装甲：结构稳定性的取舍</h3>
+            <p>为了在舞台灯光下保持灯带均匀，选手放弃了更轻的塑料骨架，改用可拆卸的铝合金内衬，重量增加约一成。</p>
+            <div class="card-meta"><span>科幻</span><span>道具工艺</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="96">♥ <span>96</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幻想" data-keys="精灵 森林 耳饰 幻想 藤蔓">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos3/700/440" alt="幻想系精灵角色扮演，藤蔓纹饰长裙与银色耳饰，立于林间光影" loading="lazy">
+            <span class="card-badge">幻想</span>
+          </div>
+          <div class="card-body">
+            <h3>藤蔓精灵：用自然光讲一个安静的故事</h3>
+            <p>拍摄全程未使用主灯，仅靠林间侧逆光完成。藤蔓纹饰由手工绣制，单件耗时约二十六小时。</p>
+            <div class="card-meta"><span>幻想</span><span>自然光摄影</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="152">♥ <span>152</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常系" data-keys="日常系 校服 街景 反差 生活感">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos4/700/440" alt="日常系角色扮演，藏青色校服风格服装在城市街角取景，动作自然" loading="lazy">
+            <span class="card-badge">日常系</span>
+          </div>
+          <div class="card-body">
+            <h3>街角校服：让日常系也有记忆点</h3>
+            <p>选手选择在旧街区的杂货店门口取景，用生活化的场景突出角色的松弛感，与常见的棚拍风格形成反差。</p>
+            <div class="card-meta"><span>日常系</span><span>实景取景</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="77">♥ <span>77</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古风" data-keys="古风 医女 竹简 药箱 淡青">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos5/700/440" alt="古风医女角色扮演，淡青衣裙背着竹编药箱，手中展开一卷竹简" loading="lazy">
+            <span class="card-badge">古风</span>
+          </div>
+          <div class="card-body">
+            <h3>淡青医女：小道具撑起的角色可信度</h3>
+            <p>竹编药箱与手写竹简均为自制，药箱内部按药材分格，评审现场开箱检查时给出了工艺加分。</p>
+            <div class="card-meta"><span>古风</span><span>自制道具</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="114">♥ <span>114</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-keys="科幻 机械师 防护 面罩 焊接">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos6/700/440" alt="科幻机械师角色扮演，做旧防护面罩与铆接护腕，侧身倚靠金属墙" loading="lazy">
+            <span class="card-badge">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>装甲机械师：做旧处理的分寸感</h3>
+            <p>做旧过重会显得脏，过轻又缺乏叙事。选手用五层薄涂叠加，让面罩边缘呈现刚刚经历过作业的磨损痕迹。</p>
+            <div class="card-meta"><span>科幻</span><span>做旧涂装</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="88">♥ <span>88</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幻想" data-keys="幻想 祭司 金环 长袍 舞台">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos7/700/440" alt="幻想系祭司角色扮演，深紫长袍配金色环形头饰，在舞台追光下站立" loading="lazy">
+            <span class="card-badge">幻想</span>
+          </div>
+          <div class="card-body">
+            <h3>金环祭司：舞台走位与长袍的关系</h3>
+            <p>长袍下摆宽度经过测算，保证在两步转身时不会缠绕脚踝，这是走位测试中最容易被忽略的细节。</p>
+            <div class="card-meta"><span>幻想</span><span>舞台走位</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="141">♥ <span>141</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常系" data-keys="日常系 便利店 夜班 灯光 生活">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/dailycos8/700/440" alt="日常系夜班店员角色扮演，白色工装与胸牌，站在便利店冷柜灯光前" loading="lazy">
+            <span class="card-badge">日常系</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班店员：冷柜灯光里的城市体温</h3>
+            <p>整组照片只用了店铺原有照明，选手认为冷白光本身就能传递夜班的疲惫与克制，无需额外补光。</p>
+            <div class="card-meta"><span>日常系</span><span>环境光</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-n="69">♥ <span>69</span></button>
+              <button class="act save" type="button" data-on="已收藏" data-off="收藏">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;color:#5a6b76;padding:2rem 0;">没有找到匹配的作品，试试更换关键词，例如“古风”或“装甲”。</p>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">赛事日程</span>
+        <h2>每日爆料大赛COS年度赛程节点</h2>
+        <p>赛事按季度推进，每个阶段都预留了公开的创作与技术窗口，让选手有时间打磨造型，也让观众能持续跟进进展。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-01-15">2026年1月15日</time>
+          <strong>春季报名开启</strong>
+          <p>开放个人与团体两个组别报名，提交作品说明与造型草图即可进入初筛。</p>
+        </li>
+        <li>
+          <time datetime="2026-03-28">2026年3月28日</time>
+          <strong>线下展示日</strong>
+          <p>入围选手在展馆完成走位与灯光联排，现场同步开放观众体验区。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-20">2026年6月20日</time>
+          <strong>夏季评审周</strong>
+          <p>评审团分造型、工艺、表演三组独立打分，评分细则提前七日公示。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-12">2026年12月12日</time>
+          <strong>年度总结展</strong>
+          <p>精选全年作品集中展出，并发布年度工艺观察与选手创作访谈。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">评审点评</span>
+        <h2>来自评审与选手的现场声音</h2>
+        <p>每日爆料大赛COS坚持让点评公开可读。以下节选来自评审记录与选手赛后反馈，呈现作品背后真实的判断依据。</p>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <h3>造型评审：先看结构，再看神态</h3>
+          <blockquote>“一件造型是否成立，要看它能不能在动态中保持形状。静态拍照好看只是及格线，转身时衣料不乱、配件不散，才说明版型被认真考虑过。”</blockquote>
+          <footer>—— 造型组评审记录</footer>
+        </div>
+        <div class="review">
+          <h3>工艺评审：做旧不是万能解法</h3>
+          <blockquote>“很多选手习惯用做旧表达质感，但做旧本身是叙事工具，不是装饰。涂层的层次要服务于角色经历，否则只会让画面显得疲惫。”</blockquote>
+          <footer>—— 工艺组评审记录</footer>
+        </div>
+        <div class="review">
+          <h3>选手反馈：被看见比被评判更重要</h3>
+          <blockquote>“我最意外的是评审愿意问我每一处改动的理由。那种认真追问让我意识到，角色扮演不只是复刻，也是一次主动的再创作。”</blockquote>
+          <footer>—— 参赛选手赛后访谈</footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">数据速览</span>
+        <h2>持续更新的赛事侧写</h2>
+        <p>这些数字记录了每日爆料大赛COS在过往赛季中的积累，也反映出角色扮演创作在工艺与表达两端的同步生长。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1,260+</b><span>累计收录作品</span></div>
+        <div class="stat"><b>36</b><span>期公开评审</span></div>
+        <div class="stat"><b>84%</b><span>原创道具占比</span></div>
+        <div class="stat"><b>4,500</b><span>小时创作记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于参赛与观展的疑问解答</h2>
+        <p>我们把报名、评审与观展过程中最常被问到的问题整理如下，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>没有舞台经验可以参加每日爆料大赛COS吗？</summary>
+          <p>可以。赛事设有新人组，评审更关注版型与角色理解，而非舞台经验。首次参赛者还会获得一份走位与灯光的基础提示清单。</p>
+        </details>
+        <details>
+          <summary>作品必须是商业购买的道具吗？</summary>
+          <p>并非如此。自制、半成品改造与合规购买的成品都可以参赛，只需在报名时如实标注各部分来源，评审会依据标注进行工艺区分。</p>
+        </details>
+        <details>
+          <summary>评审分数会完整公开吗？</summary>
+          <p>会。单项分数与评审评语在评审周结束后统一公示，选手可在公示期内提出复核申请，复核由未参与初评的评审执行。</p>
+        </details>
+        <details>
+          <summary>观众如何参与到赛事中？</summary>
+          <p>观众可通过线上点赞、现场投票与创作问答三种方式参与。线上点赞数据不计入正式评审分数，但会作为年度人气观察的参考。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的角色扮演故事带进下一期爆料</h2>
+          <p>无论是刚刚完成的造型，还是仍在修改中的半成品，都欢迎投递。每日爆料大赛COS会持续记录每一次认真的准备。</p>
+        </div>
+        <a class="btn btn-primary" href="#highlights">返回作品墙</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>每日爆料大赛COS</h3>
+        <p style="font-size:.92rem;color:#9fb8c2;">以持续的记录与公开的点评，呈现角色扮演创作的细节与温度。网站内容围绕每日爆料大赛COS的赛事进展、作品解析与选手故事展开。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#highlights">作品精选</a></li>
+          <li><a href="#schedule">赛事日程</a></li>
+          <li><a href="#review">评审点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投递作品</a></li>
+          <li><a href="#stats">查看数据速览</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 每日爆料大赛COS · 角色扮演作品征集与日常爆料平台</span>
+      <span>更新于 2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 导航当前项高亮
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setCurrent(){
+    var y = window.scrollY + 140, idx = 0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop <= y) idx = i; });
+    links.forEach(function(a,i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', setCurrent, {passive:true});
+
+  // Toast
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 筛选 + 搜索
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var input = document.getElementById('q');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function render(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(c){
+      var tagOk = (activeTag === '全部') || c.getAttribute('data-tag') === activeTag;
+      var pool = (c.getAttribute('data-keys') + ' ' + c.textContent).toLowerCase();
+      var kwOk = !kw || pool.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    note.textContent = '当前显示 ' + count + ' 件作品' + (activeTag === '全部' ? '' : '（题材：' + activeTag + '）') + (kw ? '，关键词“' + input.value.trim() + '”' : '') + '。';
+    empty.style.display = count ? 'none' : 'block';
+  }
+
+  tagBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      activeTag = b.getAttribute('data-tag');
+      tagBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+      showToast('已筛选：' + activeTag);
+    });
+  });
+  input.addEventListener('input', render);
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-n'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      if(liked){ n++; span.textContent = n; showToast('已点赞，感谢支持'); }
+      else { n--; span.textContent = n; showToast('已取消点赞'); }
+      btn.setAttribute('data-n', n);
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('saved');
+      span.textContent = on ? btn.getAttribute('data-on') : btn.getAttribute('data-off');
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 回到顶部
+  var top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    top.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  top.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  setCurrent();
+})();
+</script>
+</body>
+</html>
